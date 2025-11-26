@@ -1,16 +1,20 @@
-## Hi there 👋
+# About me 👋
+**I'm a Business Analyst focused on transforming data into actionable insights that help businesses grow. I specialize in:**
 
-<!--
-**kakatkarvikram1-arch/kakatkarvikram1-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📊 Power BI Dashboard Development  
+- 🧠 Data Cleaning & Analysis using Python  
+- 🗄 SQL Queries, Joins, CTEs, Window Functions  
+- 📈 Marketing Analytics (GA4, Meta Ads, Campaign Performance)  
+- 🔍 Funnel Analysis, Cohort Analysis, Conversion Tracking  
+- 🧹 Automating Reports and Data Quality Checks
+- 🌱I enjoy solving real business problems, building analytics solutions, and continuously learning new tools and techniques.
+- ### 🔧 Tools I Work With
+    Power BI | SQL | Python | Excel | Google Analytics (GA4) | BigQuery | Git | Looker Studio
+  ### 📌 What You’ll Find in My GitHub
+- Interactive dashboards  
+- Data analytics projects  
+- SQL practice queries  
+- Python data analysis scripts  
+- End-to-end case studies  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
